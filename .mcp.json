@@ -6,7 +6,7 @@
     },
     "zenuml-render": {
       "type": "http",
-      "url": "https://zenuml.com/mcp"
+      "url": "https://zenuml.com/mcp?via=plugin-claude"
     }
   }
 }
